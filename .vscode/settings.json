@@ -1,0 +1,9 @@
+{
+    "terminal.integrated.defaultProfile.linux": "",
+    "terminal.integrated.defaultProfile.osx": "",
+    "launch": {
+        
+        "configurations": [],
+        "compounds": []
+    }
+}
